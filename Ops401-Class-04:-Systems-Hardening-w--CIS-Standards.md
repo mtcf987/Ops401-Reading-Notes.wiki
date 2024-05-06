@@ -17,3 +17,4 @@ The 7 (seven) strategies are defined as the following benchmarks: **OS, server s
 I would share the benefits and provide examples of why the company should make the shift. The benefits certainly outweigh the risks and the CIS benchmarks cover a broad spectrum of the companies IT structures.
 
 ## Things I would like to know more about:
+* Examples of other companies having made the switch in time for compliance and details of how they benefitted.
