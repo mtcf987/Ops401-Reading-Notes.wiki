@@ -1,5 +1,5 @@
 # Why this topic is important:
-IDS provides alerts when risks/threats are detected which can help to mitigate breaches.
+* IDS provides alerts when risks/threats are detected which can help to mitigate breaches.
 ## Resources:
 * [The Pros and Cons of Network Intrusion Detection Systems](https://blog.rapid7.com/2017/01/11/the-pros-cons-of-intrusion-detection-systems/)
 * [Network Intrusion Detection and Prevention - CompTIA Security+ SY0-501 - 2.1](https://www.youtube.com/watch?v=hEgWPWIuq_s&ab_channel=ProfessorMesser)
