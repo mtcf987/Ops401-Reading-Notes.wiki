@@ -1,7 +1,7 @@
 # Why this topic is important:
 Being able to protect data in transit is key to further data security.
 
-# Resources:
+# Resource(s):
 * [Data Protection: Data In transit vs. Data At Rest](https://digitalguardian.com/blog/data-protection-data-in-transit-vs-data-at-rest)
 
 # Questions & Answers:
