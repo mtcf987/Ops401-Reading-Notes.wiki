@@ -16,9 +16,11 @@ The example of data being in transit is when files are sent via email or even th
 
 * Explain the role data encryption with regards to the CIA triad.
 
-Confidentiality - Encryption provides a sort of "mask" or "modified sequence" to protect data as it makes it less distinguishable/readable.
-Integrity - When data is well encrypted it provides the protection needed to continue to rely on encryption.
-Availability - This would help in preventing bad-actors or unauthorized users from accessing the data.
+*Confidentiality* - Encryption provides a sort of "mask" or "modified sequence" to protect data as it makes it less distinguishable/readable.
+
+*Integrity* - When data is well encrypted it provides the protection needed to continue to rely on encryption.
+
+*Availability* - This would help in preventing bad-actors or unauthorized users from accessing the data.
 
 # Things I would like to know more about:
 * Full Disk Encryption (FDE)
